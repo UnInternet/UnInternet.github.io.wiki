@@ -1,2 +1,1 @@
-*(c) 2023 UnInternet*  
-MIT License
+*(c) 2023 UnInternet, MIT License*

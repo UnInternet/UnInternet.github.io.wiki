@@ -1,3 +1,3 @@
 **UnWiki**
 ***
-(c) 2023, MIT License, Powered by GitHub (and possibly markdown)
+© 2023 UnInternet, MIT License, Powered by GitHub (and possibly markdown)

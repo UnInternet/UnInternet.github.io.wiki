@@ -1,4 +1,4 @@
-The following is a copy of the file [LICENSE.txt](/UnInternet/uninternet.github.io/LICENSE.txt) the file is the license of this project, hope you're having a "bad time" while reading it
+The following is a copy of the file [LICENSE.txt](/UnInternet/uninternet.github.io/blob/main/LICENSE.txt) the file is the license of this project, hope you're having a "bad time" while reading it
 
 ```
 BSD 2-Clause License

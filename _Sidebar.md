@@ -1,5 +1,4 @@
 *© 2023 UnInternet, MIT License*
 
 `<blockquote>`*of the day*
-> I'm currently listening to the The Social Media soundtrack, hella fire.  
-> *P.S.: you can edit this quote per day*
+> Nobody edited this quote so here i go: now i am listening to neoy2k music
